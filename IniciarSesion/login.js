@@ -57,7 +57,7 @@ function login() {
     if (cliente.login()) {
         cliente.iniciarSesion();
         attempts = 0;
-        window.location.href = "../Panel/panelcajero.html";
+        window.location.href = "../Panel/panelCajero.html";
         return;
     }
 
